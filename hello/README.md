@@ -48,7 +48,7 @@ hello/
 ## Running the Application
 
 ### Prerequisites
-- Java 17 or higher
+- Java 25 or higher
 - Maven 3.6+
 
 ### Build
@@ -71,8 +71,8 @@ java -jar target/todos-1.0.0.jar
 
 ## Technology Stack
 
-- **Backend**: Spring Boot 3.1.5
-- **Language**: Java 17
+- **Backend**: Spring Boot 3.5.16
+- **Language**: Java 25
 - **Frontend**: HTML5, CSS3, Vanilla JavaScript
 - **API**: RESTful API with JSON
 
